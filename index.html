@@ -1579,9 +1579,20 @@ async function forceLocalLogout(reasonMsg) {
 function resolveQuestionsSource() {
   if (window.allModulesData && typeof window.allModulesData === 'object') return window.allModulesData;
   if (typeof allModulesData !== 'undefined' && allModulesData && typeof allModulesData === 'object') return allModulesData;
+
+  // ចាប់យកគ្រប់ផ្នែក dataMET01, dataMET02, dataMET03, dataMET04... ដោយស្វ័យប្រវត្តិ
+  const metModules = {};
+  if (typeof dataMET01 !== 'undefined' && Array.isArray(dataMET01) && dataMET01.length > 0) metModules["MET 01"] = dataMET01;
+  if (typeof dataMET02 !== 'undefined' && Array.isArray(dataMET02) && dataMET02.length > 0) metModules["MET 02"] = dataMET02;
+  if (typeof dataMET03 !== 'undefined' && Array.isArray(dataMET03) && dataMET03.length > 0) metModules["MET 03"] = dataMET03;
+  if (typeof dataMET04 !== 'undefined' && Array.isArray(dataMET04) && dataMET04.length > 0) metModules["MET 04"] = dataMET04;
+  if (typeof dataMET05 !== 'undefined' && Array.isArray(dataMET05) && dataMET05.length > 0) metModules["MET 05"] = dataMET05;
+  if (typeof dataMET06 !== 'undefined' && Array.isArray(dataMET06) && dataMET06.length > 0) metModules["MET 06"] = dataMET06;
+
+  if (Object.keys(metModules).length > 0) return metModules;
+
   if (typeof questions !== 'undefined' && questions) return questions;
   if (window.questions) return window.questions;
-  if (typeof dataMET01 !== 'undefined' && dataMET01) return dataMET01;
   if (typeof quizData !== 'undefined' && quizData) return quizData;
   if (window.quizData) return window.quizData;
   return null;
