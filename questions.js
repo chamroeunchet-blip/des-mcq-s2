@@ -3290,7 +3290,2826 @@ const dataMET01 = [
 ];
 
 // សម្រាប់ផ្នែកផ្សេងទៀត (អ្នកអាចបន្ថែមសំណួរចូលតាមក្រោយ ឬបែងចែកពី dataMET01 មកដាក់ក៏បាន)
-const dataMET02 = [];
+const dataMET02 = [
+
+  {
+    "id": 1,
+    "question": "1) Under Sub-Decree No. 61, how should a doctor handle a patient's private medical information?",
+    "correct": "Keep it confidential unless required by law or consent is given",
+    "incorrect": [
+      "Disclose it in full if the patient's condition is life-threatening",
+      "Submit all patient information to administrative staff for record-sharing",
+      "Share it if the family requests it"
+    ]
+  },
+  {
+    "id": 2,
+    "question": "2) A doctor performs a procedure outside their formal training due to lack of specialists in a rural area. What is the BEST ethical judgment?",
+    "correct": "Justifiable only if within competence and necessity",
+    "incorrect": [
+      "Acceptable if patient consents",
+      "Always acceptable in low-resource settings",
+      "Always unethical"
+    ]
+  },
+  {
+    "id": 3,
+    "question": "3) In a busy hospital setting, many doctors routinely provide only brief explanations before procedures due to time constraints. A junior doctor adopts this practice without ensuring that patients fully understand the risks and alternatives. Which statement is the MOST accurate ethical judgment?",
+    "correct": "Unethical despite being common, as it compromises valid informed consent",
+    "incorrect": [
+      "Acceptable because it reflects common practice in the institution",
+      "Acceptable if patients do not raise concerns or complaints",
+      "Acceptable if the procedure is low risk",
+      "Justifiable in high workload settings where efficiency is necessary"
+    ]
+  },
+  {
+    "id": 4,
+    "question": "4) A doctor is involved in a case of suspected gross negligence resulting in a patient's death at a national hospital. The patient's family raises concerns and is considering further action. What is the MOST appropriate understanding of how the case may be handled?",
+    "correct": "The hospital handles the case internally first unless a legal complaint is filed",
+    "incorrect": [
+      "The Medical Council of Cambodia handles the case first",
+      "The case may be handled by the hospital, the Medical Council of Cambodia, and the court at the same time",
+      "The case should be referred directly to the court, as it involves a patient death"
+    ]
+  },
+  {
+    "id": 5,
+    "question": "5) Which of the following best defines medical professionalism?",
+    "correct": "Commitment to high standard of behaviors expected by society and patients",
+    "incorrect": [
+      "The ability to make independent clinical decisions",
+      "Strict adherence to institutional policies and clinical guidelines",
+      "Possessing medical knowledge, technical and non-technical skills"
+    ]
+  },
+  {
+    "id": 6,
+    "question": "6) A conscious adult patient is assessed to have decision-making capacity and refuses a recommended life-saving surgery after receiving adequate information. The patient's family strongly disagrees and insists that the surgery should proceed. What is the MOST appropriate action?",
+    "correct": "Respect the patient's decision after confirming capacity and ensuring informed refusal",
+    "incorrect": [
+      "Allow the family to decide, as they will provide ongoing care",
+      "Delay the decision and negotiate with the family until agreement is reached",
+      "Proceed with surgery in the patient's best interest despite refusal",
+      "Seek legal intervention to override the patient's refusal"
+    ]
+  },
+  {
+    "id": 7,
+    "question": "7) Which of the following is NOT a disciplinary action that the Medical Council of Cambodia may impose under the Royal Decree?",
+    "correct": "Mandatory retraining in a specific medical course before resuming clinical duties",
+    "incorrect": [
+      "Temporary or permanent prohibition from professional practice",
+      "A formal letter warning",
+      "Deletion of the physician's name from the Medical Council register",
+      "Reprimand with record in personal file"
+    ]
+  },
+  {
+    "id": 8,
+    "question": "8) A patient previously expressed refusal of a recommended surgery during a consultation. The patient is now unconscious and presents in an emergency where the same intervention is immediately required to save life. No family members are present, and no formal documentation of the prior refusal is available. What is the MOST appropriate action?",
+    "correct": "Proceed with life-saving treatment under the presumption of implied consent in emergencies",
+    "incorrect": [
+      "Transfer the patient to another facility for further decision-making",
+      "Delay intervention until the patient regains capacity",
+      "Wait for family members to provide consent",
+      "Respect the prior refusal and withhold treatment"
+    ]
+  },
+  {
+    "id": 9,
+    "question": "9) In a busy hospital, a patient signs a consent form before surgery but was not properly informed about risks or alternatives. Which statement is MOST accurate?",
+    "correct": "Consent is invalid due to lack of information",
+    "incorrect": [
+      "Consent is valid if the doctor believes it is beneficial",
+      "Consent is valid if family agrees",
+      "Consent is valid because it is signed"
+    ]
+  },
+  {
+    "id": 10,
+    "question": "10) A doctor posts a clinical photo on social media showing a patient's condition. The patient's face is blurred, and no name or direct identifiers are included. The patient gave verbal consent during the consultation. The post is framed as raising awareness about a rare disease.",
+    "correct": "Ethically permissible only if consent is informed, specific to public sharing, and contextual identification risk is carefully assessed",
+    "incorrect": [
+      "Unethical because any patient image sharing on social media is inherently inappropriate",
+      "Acceptable if the post contributes to general medical awareness",
+      "Acceptable if verbal consent was obtained and no direct identifiers are present"
+    ]
+  },
+  {
+    "id": 11,
+    "question": "11) A patient with severe infection refuses antibiotics despite understanding the risks. The doctor believes treatment is necessary to save the patient. What is the MOST appropriate action?",
+    "correct": "Respect refusal after ensuring informed decision",
+    "incorrect": [
+      "Discharge the patient immediately",
+      "Ask family to override patient decision",
+      "Administer antibiotics without consent",
+      "Transfer to another department"
+    ]
+  },
+  {
+    "id": 12,
+    "question": "12) A colleague notices that a doctor has developed a medical condition affecting their ability to make safe clinical decisions but continues practicing. What is the most appropriate professional response?",
+    "correct": "Raise concern through appropriate channels to protect patient safety",
+    "incorrect": [
+      "Discuss informally but take no further action",
+      "Report directly to police",
+      "Ignore the issue to respect colleague autonomy"
+    ]
+  },
+  {
+    "id": 13,
+    "question": "13) Which of the following scenarios is an example of an ethical dilemma?",
+    "correct": "A patient refuses chemotherapy, but their family insists the doctor proceed with treatment.",
+    "incorrect": [
+      "A physician completes a referral to a specialist as requested by the patient.",
+      "A patient requests their medical records and the clinic provides them as required by law.",
+      "A nurse notices a patient is in severe pain but has no standing orders for pain relief"
+    ]
+  },
+  {
+    "id": 14,
+    "question": "14) You see a colleague posting unprofessional content online about patients. What is the MOST appropriate action?",
+    "correct": "Privately address the colleague first",
+    "incorrect": [
+      "Ignore it",
+      "Comment on their post",
+      "Inform the head of department"
+    ]
+  },
+  {
+    "id": 15,
+    "question": "15) Virtue ethics focuses on:",
+    "correct": "The moral characters of the individual",
+    "incorrect": [
+      "The consequences of actions",
+      "The duties of the healthcare provider",
+      "Following institutional policies, clinical protocols and rules"
+    ]
+  },
+  {
+    "id": 16,
+    "question": "16) Altruism is best demonstrated when a physician:",
+    "correct": "Prioritizes the patient's needs, even when it involves personal inconvenience or added burden",
+    "incorrect": [
+      "Chooses to limit after-hours duties to preserve personal well-being and prevent burnout",
+      "Manages each consultation efficiently to maintain productivity and meet institutional targets",
+      "Refers complex cases to colleagues to optimize care continuity and reduce potential errors"
+    ]
+  },
+  {
+    "id": 17,
+    "question": "17) A senior doctor delegates a clinical procedure to a junior colleague who is not trained to perform it. A complication occurs. Who holds primary professional responsibility?",
+    "correct": "The senior doctor who delegated the task",
+    "incorrect": [
+      "The head of department",
+      "The junior doctor only",
+      "The patient for consenting"
+    ]
+  },
+  {
+    "id": 18,
+    "question": "18) Which of the following best reflects the attribute of accountability?",
+    "correct": "Taking responsibility for one's decisions, actions, and their consequences",
+    "incorrect": [
+      "Relying on teamwork to handle complex decisions",
+      "Prioritizing patient care over documentation when time is limited",
+      "Responding to patient complaints"
+    ]
+  },
+  {
+    "id": 19,
+    "question": "19) A doctor continues to see patients after their health practitioner license has expired, believing renewal is only an administrative formality. What is the most appropriate professional judgment?",
+    "correct": "A violation regardless of intent or competence",
+    "incorrect": [
+      "Acceptable if the doctor is competent",
+      "Acceptable if renewal is in process",
+      "Acceptable if patients are informed"
+    ]
+  },
+  {
+    "id": 20,
+    "question": "20) Which of the following is NOT a requirement for obtaining a health practitioner license in Cambodia under the 2016 Law Regulation of Health Practitioners?",
+    "correct": "Absence of criminal conviction",
+    "incorrect": [
+      "Good health (fitness to practice)",
+      "Registration with the relevant Health Professional Council",
+      "Completion of mandatory continuing professional development (CPD) credits prior to first registration",
+      "Recent qualification or recent practice (within the last 5 years)"
+    ]
+  },
+  {
+    "id": 21,
+    "question": "21) Deontology is best described as:",
+    "correct": "Ethics based on duties and moral rules",
+    "incorrect": [
+      "Ethics based on personal virtues",
+      "Ethics based on evidence-based medicine",
+      "Ethics based on the greatest benefits for all principle"
+    ]
+  },
+  {
+    "id": 22,
+    "question": "22) A patient asks about their terminal diagnosis. The family asks the doctor not to tell them. What is the BEST approach?",
+    "correct": "Assess patient preference for information",
+    "incorrect": [
+      "Tell patient everything immediately",
+      "Avoid discussion",
+      "Follow family request"
+    ]
+  },
+  {
+    "id": 23,
+    "question": "23) A general practitioner in a rural health center performs a complex surgical procedure outside their certified scope because no specialist is available and the patient's condition is deteriorating. The patient later develops complications. What is the MOST appropriate professional judgment?",
+    "correct": "The action may be understandable in context but still requires justification against professional standards and patient safety",
+    "incorrect": [
+      "The action is justified because of limited resources",
+      "The action is acceptable if the doctor had good intentions",
+      "The action is acceptable if the patient's family provided consent"
+    ]
+  },
+  {
+    "id": 24,
+    "question": "24) A doctor who recently graduated has not yet obtained a physician license but begins seeing patients independently in a private clinic, arguing that they are fully trained and competent. What is the most appropriate interpretation under the Law on Regulation of Health Practitioners 2016?",
+    "correct": "A violation because both registration and a valid license are required",
+    "incorrect": [
+      "Acceptable if supervised by a senior doctor",
+      "Acceptable if the doctor is clinically competent",
+      "Acceptable if patients provide consent"
+    ]
+  },
+  {
+    "id": 25,
+    "question": "25) Utilitarianism focuses on",
+    "correct": "The consequences of actions and maximizing overall good",
+    "incorrect": [
+      "Developing good character traits",
+      "Following rules and obligations",
+      "Respecting patient choices"
+    ]
+  },
+  {
+    "id": 26,
+    "question": "26) An elderly patient with confusion refuses treatment. It is unclear if they understand the situation. What is the BEST next step?",
+    "correct": "Assess decision-making capacity",
+    "incorrect": [
+      "Ignore refusal",
+      "Respect refusal immediately",
+      "Ask family to decide"
+    ]
+  },
+  {
+    "id": 27,
+    "question": "27) What is the primary purpose of Sub-Decree No. 61 on the Code of Conduct for Physicians in Cambodia?",
+    "correct": "To define the ethical and professional responsibilities of medical doctors",
+    "incorrect": [
+      "To establish national standards for medical licensing",
+      "To regulate continuing professional development requirements",
+      "To provide legal procedures for handling malpractice lawsuits"
+    ]
+  },
+  {
+    "id": 28,
+    "question": "28) Two patients need dialysis, but only one machine is available. One patient has a significantly higher chance of survival with treatment. What is the MOST ethically justifiable approach?",
+    "correct": "Allocate the machine to the patient with the better prognosis",
+    "incorrect": [
+      "Divide treatment time equally between both patients",
+      "Treat the patient who arrived first to ensure fairness in access",
+      "Select randomly to avoid bias",
+      "Prioritize the patient who is younger who has higher chance of survival contributing to more social benefits in the long run"
+    ]
+  },
+  {
+    "id": 29,
+    "question": "29) A competent adult patient refuses a life-saving blood transfusion due to religious beliefs. The doctor respects the decision. Which ethical principle is MOST directly upheld?",
+    "correct": "Autonomy",
+    "incorrect": [
+      "Non-maleficence",
+      "Justice",
+      "Beneficence"
+    ]
+  },
+  {
+    "id": 30,
+    "question": "30) A doctor is invited to participate in a short online health education video discussing a common medical condition and general preventive measures. The content is accurate, balanced, and does not explicitly recommend any specific product. At the end of the video, a company's supplement product is briefly shown. The doctor receives a modest honorarium, and the collaboration is disclosed.",
+    "correct": "Potentially ethically problematic due to implicit endorsement and conflict of interest despite educational framing",
+    "incorrect": [
+      "Ethically acceptable if the doctor's professional opinion remains independent and disclosure is provided",
+      "Ethically acceptable because the educational content is accurate and no direct endorsement is made",
+      "Ethically justified if the video increases public awareness and promotes health-seeking behavior"
+    ]
+  },
+  {
+    "id": 31,
+    "question": "31) Which competency best reflects the ability to explain normal human structure and functions?",
+    "correct": "Demonstrate knowledge and application of biomedical sciences",
+    "incorrect": [
+      "Demonstrate effective communication with patients",
+      "Practice medicine in a broader community context",
+      "Demonstrate understanding of telemedicine"
+    ]
+  },
+  {
+    "id": 32,
+    "question": "32) A learner who explains the scientific basis for disease presentations is demonstrating competence in:",
+    "correct": "Biomedical sciences",
+    "incorrect": [
+      "Behavioral sciences",
+      "Leadership",
+      "Health surveillance"
+    ]
+  },
+  {
+    "id": 33,
+    "question": "33) Which factor is specifically included when justifying the selection of appropriate investigations for a clinical case?",
+    "correct": "Prevalence of the disease",
+    "incorrect": [
+      "Patient social media preference",
+      "Doctor's personal habit",
+      "Hospital advertising policy"
+    ]
+  },
+  {
+    "id": 34,
+    "question": "34) A student who explains the principles underlying investigative techniques is meeting which indicator?",
+    "correct": "Understanding investigative principles",
+    "incorrect": [
+      "Safe prescribing",
+      "Community orientation",
+      "Peer-assisted learning"
+    ]
+  },
+  {
+    "id": 35,
+    "question": "35) Selecting appropriate management for common diseases, including prevention, most directly reflects:",
+    "correct": "Biomedical science application",
+    "incorrect": [
+      "Leadership in governance",
+      "Medical advertising standards",
+      "Research dissemination"
+    ]
+  },
+  {
+    "id": 36,
+    "question": "36) Knowledge of drug actions, therapeutics, pharmacokinetics, side effects, and interactions belongs to:",
+    "correct": "Biomedical sciences",
+    "incorrect": [
+      "Communication and Collaboration",
+      "Community-based screening",
+      "Quality planning"
+    ]
+  },
+  {
+    "id": 37,
+    "question": "37) According to the BMSc framework, antimicrobial use should:",
+    "correct": "Follow national guidelines and avoid overuse",
+    "incorrect": [
+      "Be maximized to ensure broad coverage",
+      "Be delegated to non-clinical staff",
+      "Ignore local resistance patterns"
+    ]
+  },
+  {
+    "id": 38,
+    "question": "38) Applying bio-psycho-social concepts of health, illness, and disease is part of:",
+    "correct": "Behavioral sciences",
+    "incorrect": [
+      "Governance",
+      "Informed consent",
+      "Telemedicine"
+    ]
+  },
+  {
+    "id": 39,
+    "question": "39) Which topic is specifically named under behavioral sciences?",
+    "correct": "Human behavior at an individual and societal level",
+    "incorrect": [
+      "ICD-11 coding",
+      "Advertising of private services",
+      "Management of cold chain systems"
+    ]
+  },
+  {
+    "id": 40,
+    "question": "40) Discussion of behavioral change and treatment compliance belongs to:",
+    "correct": "Behavioral sciences",
+    "incorrect": [
+      "Patient safety",
+      "Professional boundary management",
+      "Statistical analysis"
+    ]
+  },
+  {
+    "id": 41,
+    "question": "41) Managing patients with dependence issues, self-harm, and stigmatized behaviors is listed under:",
+    "correct": "Behavioral sciences",
+    "incorrect": [
+      "Leadership",
+      "Health informatics",
+      "Advertising ethics"
+    ]
+  },
+  {
+    "id": 42,
+    "question": "42) Conducting and documenting a comprehensive history including mental, family, and social history belongs to:",
+    "correct": "Clinical assessment, diagnosis, and management",
+    "incorrect": [
+      "Quality control",
+      "Commercial conflict management",
+      "Governance responsibility"
+    ]
+  },
+  {
+    "id": 43,
+    "question": "43) A thorough and respectful physical and mental state examination should be:",
+    "correct": "Sensitive, efficient, and systematic",
+    "incorrect": [
+      "Rushed to save time",
+      "Performed only after laboratory confirmation",
+      "Limited to physical findings"
+    ]
+  },
+  {
+    "id": 44,
+    "question": "44) Making accurate observations of clinical phenomena and critically analyzing data most directly supports:",
+    "correct": "Clinical reasoning",
+    "incorrect": [
+      "Public advertising",
+      "Team supervision",
+      "Billing systems"
+    ]
+  },
+  {
+    "id": 45,
+    "question": "45) Selecting relevant investigations and correctly interpreting and recording findings is part of:",
+    "correct": "Clinical assessment and diagnosis",
+    "incorrect": [
+      "Community orientation",
+      "Emotional resilience only",
+      "Health center licensing"
+    ]
+  },
+  {
+    "id": 46,
+    "question": "46) Determining differential diagnoses and defending clinical reasoning demonstrates:",
+    "correct": "Diagnostic competence",
+    "incorrect": [
+      "Administrative compliance only",
+      "Advertising professionalism",
+      "Statistical coding alone"
+    ]
+  },
+  {
+    "id": 47,
+    "question": "47) Writing and implementing a management plan based on clinical reasoning reflects:",
+    "correct": "Clinical assessment and management",
+    "incorrect": [
+      "Management and leadership",
+      "Peer-assisted learning",
+      "Commercial disclosure"
+    ]
+  },
+  {
+    "id": 48,
+    "question": "48) Which action is explicitly included under emergency care?",
+    "correct": "Prescribing drugs safely and effectively",
+    "incorrect": [
+      "Advertising specialist services",
+      "Updating social media communication",
+      "Negotiating fees"
+    ]
+  },
+  {
+    "id": 49,
+    "question": "49) Developing management plans in different disciplines most strongly reflects:",
+    "correct": "Cross-disciplinary clinical reasoning",
+    "incorrect": [
+      "Website communication standards",
+      "Health commercial arrangements",
+      "Personal beliefs policy"
+    ]
+  },
+  {
+    "id": 50,
+    "question": "50) Placing patient needs and safety at the center of care is an example of:",
+    "correct": "Patient-centered quality and safety practice",
+    "incorrect": [
+      "Resource marketing",
+      "Research ethics committee work only",
+      "Hospital credentialing"
+    ]
+  },
+  {
+    "id": 51,
+    "question": "51) Accepting responsibility for personal circumstances that may impair performance primarily promotes:",
+    "correct": "Patient safety",
+    "incorrect": [
+      "Financial gain",
+      "Marketing autonomy",
+      "Specialty registration"
+    ]
+  },
+  {
+    "id": 52,
+    "question": "52) In the event of a therapeutic incident, the clinician should first:",
+    "correct": "Act promptly to minimize harm and prevent recurrence",
+    "incorrect": [
+      "Hide the event",
+      "Publish the case online",
+      "Ignore it if no complaint is made"
+    ]
+  },
+  {
+    "id": 53,
+    "question": "53) Documentation of therapeutic errors should include:",
+    "correct": "Actions taken to minimize impact and prevent recurrence",
+    "incorrect": [
+      "Only the names of staff on duty",
+      "Personal opinions about the patient",
+      "Advertising implications"
+    ]
+  },
+  {
+    "id": 54,
+    "question": "54) Reporting incidents according to institutional requirements is intended to promote:",
+    "correct": "A culture of safety",
+    "incorrect": [
+      "Professional advertising",
+      "Private income generation",
+      "Specialty competition"
+    ]
+  },
+  {
+    "id": 55,
+    "question": "55) Proper patient identification and informed consent before procedures are linked in the framework because both support:",
+    "correct": "Safe medical practice",
+    "incorrect": [
+      "Public relations",
+      "Telemarketing",
+      "Community elections"
+    ]
+  },
+  {
+    "id": 56,
+    "question": "56) Infection prevention and control in patient interactions includes:",
+    "correct": "Hand hygiene and PPE use",
+    "incorrect": [
+      "Marketing transparency",
+      "Leadership elections",
+      "Research publishing only"
+    ]
+  },
+  {
+    "id": 57,
+    "question": "57) Adopting a patient-centered approach while promoting empowerment and continuity of care is part of:",
+    "correct": "Primary care and community-based medicine",
+    "incorrect": [
+      "Pharmaceutical marketing",
+      "Statistical research design",
+      "Media communication"
+    ]
+  },
+  {
+    "id": 58,
+    "question": "58) Managing multiple simultaneous acute and chronic complaints reflects a:",
+    "correct": "Comprehensive approach",
+    "incorrect": [
+      "Holistic approach only",
+      "Financial approach",
+      "Restrictive referral approach"
+    ]
+  },
+  {
+    "id": 59,
+    "question": "59) First-contact care should be accessible regardless of:",
+    "correct": "Race, age, gender, ethnicity, or religion",
+    "incorrect": [
+      "Only insurance status",
+      "Only occupation",
+      "Only residence in the capital"
+    ]
+  },
+  {
+    "id": 60,
+    "question": "60) Reconciling the needs of individual patients with those of the community and available resources is called:",
+    "correct": "Community orientation",
+    "incorrect": [
+      "Commercial alignment",
+      "Defensive medicine",
+      "Data triangulation"
+    ]
+  },
+  {
+    "id": 61,
+    "question": "61) Taking cultural and additional dimensions into account is part of a:",
+    "correct": "Holistic approach",
+    "incorrect": [
+      "Punitive approach",
+      "Technology-only approach",
+      "Specialty-only approach"
+    ]
+  },
+  {
+    "id": 62,
+    "question": "62) Participating in disease surveillance and screening is an example of:",
+    "correct": "Serving a broader community context",
+    "incorrect": [
+      "Practicing private advertising",
+      "Personal coping strategy",
+      "Conflict of interest management"
+    ]
+  },
+  {
+    "id": 63,
+    "question": "63) The role of primary care in the larger health care system is specifically addressed under:",
+    "correct": "Community practice",
+    "incorrect": [
+      "Biomedical sciences",
+      "Research governance",
+      "Clinical waste disposal"
+    ]
+  },
+  {
+    "id": 64,
+    "question": "64) Educating and managing healthcare for individuals and communities to support healthy behaviors reflects:",
+    "correct": "Community health promotion",
+    "incorrect": [
+      "Risk communication for marketing",
+      "Specialty exclusivity",
+      "Research publication standards"
+    ]
+  },
+  {
+    "id": 65,
+    "question": "65) Addressing determinants of health that affect access to services is part of",
+    "correct": "Implementing effective interventions and risk reduction strategies",
+    "incorrect": [
+      "Writing hospital advertisements",
+      "Practicing only tertiary prevention",
+      "Replacing informed consent"
+    ]
+  },
+  {
+    "id": 66,
+    "question": "66) Preventing and controlling infection in hospital, clinic, and community settings demonstrates:",
+    "correct": "Community and public health competence",
+    "incorrect": [
+      "Social media literacy",
+      "Financial administration",
+      "Specialty registration compliance"
+    ]
+  },
+  {
+    "id": 67,
+    "question": "67) Recording and reporting diseases according to Ministry of Health surveillance systems supports:",
+    "correct": "Population health monitoring",
+    "incorrect": [
+      "Commercial sponsorship",
+      "Personal branding",
+      "Insurance promotion"
+    ]
+  },
+  {
+    "id": 68,
+    "question": "68) Incorporating prevention, promotion, and health surveillance into patient interactions is an example of:",
+    "correct": "Opportunistic public health practice",
+    "incorrect": [
+      "Advertising ethics",
+      "Coding-only work",
+      "Research conflict management"
+    ]
+  },
+  {
+    "id": 69,
+    "question": "69) Recognizing health risks and psychosocial needs of a defined population is especially important for:",
+    "correct": "Vulnerable groups",
+    "incorrect": [
+      "Only private patients",
+      "Only surgical patients",
+      "Only inpatients with ICU care"
+    ]
+  },
+  {
+    "id": 70,
+    "question": "70) Applying continuous quality improvement to disease prevention and health promotion activities demonstrates:",
+    "correct": "Community-oriented quality practice",
+    "incorrect": [
+      "Research misconduct",
+      "Social media strategy",
+      "Specialist advertising"
+    ]
+  },
+  {
+    "id": 71,
+    "question": "71) Primary, secondary, and tertiary prevention are all specifically mentioned under:",
+    "correct": "Health promotion and disease prevention strategies",
+    "incorrect": [
+      "Biomedical sciences only",
+      "Management of health facilities only",
+      "Information technology only"
+    ]
+  },
+  {
+    "id": 72,
+    "question": "72) Promoting equitable health care regardless of race, ethnicity, gender, or income best reflects:",
+    "correct": "Justice in health care delivery",
+    "incorrect": [
+      "Market competition",
+      "Legal advertising control",
+      "Device management"
+    ]
+  },
+  {
+    "id": 73,
+    "question": "73) Practicing medicine according to Cambodian medical laws and regulations belongs to:",
+    "correct": "Ethics and Professionalism",
+    "incorrect": [
+      "Biomedical sciences",
+      "Telemedicine",
+      "Surveillance only"
+    ]
+  },
+  {
+    "id": 74,
+    "question": "74) Respect for health authorities and professional bodies reflects:",
+    "correct": "Professional accountability",
+    "incorrect": [
+      "Pharmacokinetics",
+      "Statistical reasoning",
+      "Personal lifestyle preference"
+    ]
+  },
+  {
+    "id": 75,
+    "question": "75) Applying principles of informed consent when dealing with patients primarily protects:",
+    "correct": "Patient autonomy",
+    "incorrect": [
+      "Market reputation",
+      "Hospital income",
+      "Research funding"
+    ]
+  },
+  {
+    "id": 76,
+    "question": "76) Learning about provider rights while respecting patient rights without discrimination reflects:",
+    "correct": "Balanced professional ethics",
+    "incorrect": [
+      "Pure administrative control",
+      "Commercial freedom",
+      "Data encryption only"
+    ]
+  },
+  {
+    "id": 77,
+    "question": "77) Integrity, confidentiality, and truthfulness are grouped together because they are foundational to:",
+    "correct": "Ethical clinical practice",
+    "incorrect": [
+      "Pharmacovigilance only",
+      "Medical licensing exams only",
+      "Financial planning only"
+    ]
+  },
+  {
+    "id": 78,
+    "question": "78) Witnessing unethical, inappropriate, or illegal conduct by patients or families requires:",
+    "correct": "Appropriate professional behavior",
+    "incorrect": [
+      "Immediate public disclosure online",
+      "Automatic discharge from care",
+      "Ignoring the event"
+    ]
+  },
+  {
+    "id": 79,
+    "question": "79) The statutory Code of Conduct for Physicians is linked with maintaining:",
+    "correct": "Safety, confidentiality, privacy, respect, and non-discrimination",
+    "incorrect": [
+      "Social media popularity",
+      "Specialist monopoly",
+      "Research grant access"
+    ]
+  },
+  {
+    "id": 80,
+    "question": "80) Demonstrating personal and professional integrity most directly supports:",
+    "correct": "Trustworthiness in practice",
+    "incorrect": [
+      "Faster laboratory turnaround",
+      "Higher advertisement reach",
+      "Reduced need for supervision always"
+    ]
+  },
+  {
+    "id": 81,
+    "question": "81) Reflection, debriefing, peer support, and asking for help are described as strategies for:",
+    "correct": "Coping with workload, uncertainty, and setbacks",
+    "incorrect": [
+      "Recruiting more patients",
+      "Avoiding documentation",
+      "Replacing consent discussions"
+    ]
+  },
+  {
+    "id": 82,
+    "question": "82) Recognizing personal and professional limitations and seeking help when patient safety may be compromised is an example of:",
+    "correct": "Safe professionalism",
+    "incorrect": [
+      "Weak leadership",
+      "Inadequate competence by definition",
+      "Unethical referral"
+    ]
+  },
+  {
+    "id": 83,
+    "question": "83) Fulfilling one's role in a manner of excellence belongs to:",
+    "correct": "Commitment to excellence and accountability",
+    "incorrect": [
+      "Disease surveillance",
+      "Clinical waste management only",
+      "Telecommunication policy"
+    ]
+  },
+  {
+    "id": 84,
+    "question": "84) Maintaining motivation and commitment is included because professionalism requires:",
+    "correct": "Sustained engagement in duty",
+    "incorrect": [
+      "Public endorsement",
+      "Reduced patient contact",
+      "Exclusive specialist practice"
+    ]
+  },
+  {
+    "id": 85,
+    "question": "85) Contributing to enhanced quality of services is part of:",
+    "correct": "Accountability of the profession",
+    "incorrect": [
+      "Marketing standards only",
+      "ICD-11 coding only",
+      "Peer rivalry"
+    ]
+  },
+  {
+    "id": 86,
+    "question": "86) Responsibility toward society and the environment while balancing care for individual patients reflects:",
+    "correct": "Social justice and common good",
+    "incorrect": [
+      "Personal branding",
+      "Defensive documentation only",
+      "Drug marketing ethics only"
+    ]
+  },
+  {
+    "id": 87,
+    "question": "87) Applying good practice related to health and safety issues in the healthcare setting is part of:",
+    "correct": "Professional accountability",
+    "incorrect": [
+      "Behavioral sciences",
+      "Telemedicine coding",
+      "Community advertising"
+    ]
+  },
+  {
+    "id": 88,
+    "question": "88) Describing human factors at individual, team, organizational, and system levels supports:",
+    "correct": "Quality improvement and risk mitigation",
+    "incorrect": [
+      "Drug promotion",
+      "Cultural stereotyping",
+      "Fee collection"
+    ]
+  },
+  {
+    "id": 89,
+    "question": "89) Quality assurance, quality improvement, quality planning, and quality control are presented as:",
+    "correct": "Complementary approaches to maintain and improve quality and safety",
+    "incorrect": [
+      "Synonyms that mean exactly the same thing",
+      "Outdated concepts no longer used",
+      "Purely financial tools"
+    ]
+  },
+  {
+    "id": 90,
+    "question": "90) Which model is specifically mentioned as a method of quality improvement?",
+    "correct": "PDSA",
+    "incorrect": [
+      "SOAP note",
+      "APGAR",
+      "FAST"
+    ]
+  },
+  {
+    "id": 91,
+    "question": "91) Using effective communication skills to obtain information needed to assess and manage a patient reflects:",
+    "correct": "Clinical communication competence",
+    "incorrect": [
+      "Coding accuracy only",
+      "Governance authority",
+      "Advertising standards"
+    ]
+  },
+  {
+    "id": 92,
+    "question": "92) Communication with patients should be empathic and avoid:",
+    "correct": "Unsafe and unfriendly terms",
+    "incorrect": [
+      "Any mention of diagnosis",
+      "Shared decision-making",
+      "Family involvement entirely"
+    ]
+  },
+  {
+    "id": 93,
+    "question": "93) Allowing patients and caregivers to express ideas, concerns, expectations, and questions supports:",
+    "correct": "Patient-centered communication",
+    "incorrect": [
+      "One-way instruction only",
+      "Defensive medicine alone",
+      "Administrative hierarchy"
+    ]
+  },
+  {
+    "id": 94,
+    "question": "94) Clear communication to ensure understanding of health status is primarily aimed at:",
+    "correct": "Informed participation in care",
+    "incorrect": [
+      "Increasing hospital advertisements",
+      "Reducing documentation requirements",
+      "Avoiding referrals altogether"
+    ]
+  },
+  {
+    "id": 95,
+    "question": "95) Dealing effectively with complaints and difficult circumstances reflects:",
+    "correct": "Communication professionalism",
+    "incorrect": [
+      "Biomedical memorization",
+      "Only legal compliance",
+      "Research methodology"
+    ]
+  },
+  {
+    "id": 96,
+    "question": "96) Applying appropriate counseling to patients and caregivers belongs to:",
+    "correct": "Communication with patients and families",
+    "incorrect": [
+      "Leadership alone",
+      "Statistical reporting",
+      "Commercial engagement"
+    ]
+  },
+  {
+    "id": 97,
+    "question": "97) Building teams and maintaining effective teamwork and interpersonal relationships are part of:",
+    "correct": "Interprofessional collaboration",
+    "incorrect": [
+      "Biomedical sciences",
+      "Infection control only",
+      "Consumer advertising"
+    ]
+  },
+  {
+    "id": 98,
+    "question": "98) Relationship-centered collaborative care requires:",
+    "correct": "Effective multidisciplinary teams",
+    "incorrect": [
+      "Independent isolated practice only",
+      "Elimination of referrals",
+      "Avoidance of community services"
+    ]
+  },
+  {
+    "id": 99,
+    "question": "99) Respect for the roles and expertise of other professionals, authorities, police, shelters, legal services, and psychosocial responders is especially relevant in:",
+    "correct": "Interprofessional teamwork across care settings",
+    "incorrect": [
+      "Pure pharmacology training",
+      "Administrative fee regulation only",
+      "Media relations only"
+    ]
+  },
+  {
+    "id": 100,
+    "question": "100) Identifying strategies to promote mutual understanding and resolve conflict supports:",
+    "correct": "A collaborative culture",
+    "incorrect": [
+      "Competition between departments",
+      "Reduced patient contact",
+      "Less accountability"
+    ]
+  },
+{
+    "id": 101,
+    "question": "101) Collaborative therapeutic shared decision-making requires:",
+    "correct": "Appropriate referrals and teamwork",
+    "incorrect": [
+      "Unilateral doctor control only",
+      "Avoidance of family discussion",
+      "Ignoring other professionals' expertise"
+    ]
+  },
+  {
+    "id": 102,
+    "question": "102) Understanding levels of care in Cambodia's healthcare system is part of:",
+    "correct": "Management and leadership",
+    "incorrect": [
+      "Biomedical sciences",
+      "Commercial organization policy",
+      "Statistical appraisal"
+    ]
+  },
+  {
+    "id": 103,
+    "question": "103) Demonstrating understanding of goals and objectives to improve healthcare delivery reflects:",
+    "correct": "Health system leadership awareness",
+    "incorrect": [
+      "Only bedside history taking",
+      "Medical advertising compliance",
+      "Research article appraisal"
+    ]
+  },
+  {
+    "id": 104,
+    "question": "104) Understanding effective management of healthcare delivery most directly concerns:",
+    "correct": "How services are organized and run",
+    "incorrect": [
+      "Only memorizing anatomy",
+      "Only interpreting lab data",
+      "Only online patient messaging"
+    ]
+  },
+  {
+    "id": 105,
+    "question": "105) Principles of leadership should be applied to:",
+    "correct": "Medical practice",
+    "incorrect": [
+      "Advertising campaigns only",
+      "Pharmaceutical sales only",
+      "Government elections only"
+    ]
+  },
+  {
+    "id": 106,
+    "question": "106) Assisting in resolving conflicts and providing support and supervision when appropriate reflects:",
+    "correct": "Practical leadership behavior",
+    "incorrect": [
+      "Purely legal compliance",
+      "Patient self-management only",
+      "Quality coding alone"
+    ]
+  },
+  {
+    "id": 107,
+    "question": "107) Applying knowledge and skills in computing, information, and communication including storing and retrieving information falls under:",
+    "correct": "Effective use of information and technology",
+    "incorrect": [
+      "Ethics only",
+      "Research governance only",
+      "Community orientation only"
+    ]
+  },
+  {
+    "id": 108,
+    "question": "108) Using information sources in relation to patient care, health promotion, research, and education demonstrates:",
+    "correct": "Information literacy in medical practice",
+    "incorrect": [
+      "Commercial advocacy only",
+      "Boundary crossing behavior",
+      "Personal belief expression"
+    ]
+  },
+  {
+    "id": 109,
+    "question": "109) Demonstrating understanding and use of telemedicine and e-health belongs to:",
+    "correct": "Information and technology competence",
+    "incorrect": [
+      "Infection control only",
+      "Referral refusal",
+      "Research misconduct policy"
+    ]
+  },
+  {
+    "id": 110,
+    "question": "110) Recognizing and using ICD-11 is primarily an example of:",
+    "correct": "Standardized health information use",
+    "incorrect": [
+      "Marketing language",
+      "Personal reflection only",
+      "Primary prevention alone"
+    ]
+  },
+  {
+    "id": 111,
+    "question": "111) Understanding innovative new technology in facilitating patient care and safety reflects:",
+    "correct": "Technology-enabled clinical improvement",
+    "incorrect": [
+      "Medical commercial sponsorship",
+      "Patient exclusion from care",
+      "Replacement of ethics by devices"
+    ]
+  },
+  {
+    "id": 112,
+    "question": "112) Critically appraising scientific articles is a competency in:",
+    "correct": "Research and Education",
+    "incorrect": [
+      "Advertising regulation",
+      "Clinical waste management",
+      "Public fee setting"
+    ]
+  },
+  {
+    "id": 113,
+    "question": "113) Formulating relevant research questions and designing appropriate studies demonstrates:",
+    "correct": "Health research competence",
+    "incorrect": [
+      "Billing competence",
+      "Only legal compliance",
+      "Emotional resilience only"
+    ]
+  },
+  {
+    "id": 114,
+    "question": "114) Using findings from the literature to answer specific clinical problems best represents:",
+    "correct": "Evidence-based practice",
+    "incorrect": [
+      "Commercial promotion",
+      "Purely theoretical learning",
+      "Avoidance of clinical judgment"
+    ]
+  },
+  {
+    "id": 115,
+    "question": "115) Understanding ethical and governance issues in medical research is important because research must be:",
+    "correct": "Scientifically and ethically sound",
+    "incorrect": [
+      "Financially dominant only",
+      "Free from all review",
+      "Limited to laboratory settings"
+    ]
+  },
+  {
+    "id": 116,
+    "question": "116) Selecting, organizing, summarizing, analyzing, interpreting, evaluating, and synthesizing clinical information reflects:",
+    "correct": "Advanced information handling in research",
+    "incorrect": [
+      "Public advertising strategy",
+      "Private fee regulation",
+      "Conflict-of-interest avoidance only"
+    ]
+  },
+  {
+    "id": 117,
+    "question": "117) Employing appropriate statistical approaches to analyze and present data is included because clinicians should:",
+    "correct": "Understand how to interpret and communicate data responsibly",
+    "incorrect": [
+      "Replace clinical judgment with statistics",
+      "Stop using literature",
+      "Avoid team discussion"
+    ]
+  },
+  {
+    "id": 118,
+    "question": "118) Communicating research findings is important because knowledge should:",
+    "correct": "Be shared for application and learning",
+    "incorrect": [
+      "Remain private whenever possible",
+      "Replace patient care",
+      "Be limited to senior staff only"
+    ]
+  },
+  {
+    "id": 119,
+    "question": "119) Sharing knowledge and skills with colleagues, trainees, and other healthcare providers reflects:",
+    "correct": "Commitment to medical education",
+    "incorrect": [
+      "Commercial sponsorship",
+      "Fee-setting authority",
+      "Patient discharge planning only"
+    ]
+  },
+  {
+    "id": 120,
+    "question": "120) Peer-Assisted Learning (PAL) is described as:",
+    "correct": "Learner-centered teaching across classroom, simulation, and clinical settings",
+    "incorrect": [
+      "Replacement of faculty teaching entirely",
+      "A financial mentorship model",
+      "An infection control protocol"
+    ]
+  },
+  {
+    "id": 121,
+    "question": "121) Providing health education to patients and family members belongs to:",
+    "correct": "Medical education and scholarship",
+    "incorrect": [
+      "Quality control only",
+      "Leadership only",
+      "Hospital licensing only"
+    ]
+  },
+  {
+    "id": 122,
+    "question": "122) Identifying learning and development needs is the first step in:",
+    "correct": "Continuous lifelong learning",
+    "incorrect": [
+      "Advertising compliance",
+      "Code violation reporting",
+      "Community surveillance only"
+    ]
+  },
+  {
+    "id": 123,
+    "question": "123) Engaging in Continuing Professional Development (CPD) is included because clinicians should:",
+    "correct": "Maintain and improve professional competence",
+    "incorrect": [
+      "Promote personal business ventures",
+      "Avoid supervision permanently",
+      "Focus only on undergraduate learning"
+    ]
+  },
+  {
+    "id": 124,
+    "question": "124) Undertaking learning activities to meet identified needs through an authentic strategic plan reflects:",
+    "correct": "Deliberate professional development",
+    "incorrect": [
+      "Opportunistic advertising",
+      "Data concealment",
+      "Elimination of assessment"
+    ]
+  },
+  {
+    "id": 125,
+    "question": "125) Managing time in learning and demonstrating focus are included because effective CPD requires:",
+    "correct": "Self-directed discipline",
+    "incorrect": [
+      "Only attendance at lectures",
+      "Outsourcing competence",
+      "No reflection"
+    ]
+  },
+  {
+    "id": 126,
+    "question": "126) Demonstrating knowledge about metacognition in learning means:",
+    "correct": "Learning how to learn",
+    "incorrect": [
+      "Memorizing more facts without reflection",
+      "Avoiding feedback",
+      "Only teaching others"
+    ]
+  },
+  {
+    "id": 127,
+    "question": "127) A core theme repeatedly cited in the Scope and Standards book is:",
+    "correct": "Good medical practice",
+    "incorrect": [
+      "Entertainment policy",
+      "Tourism management",
+      "Building architecture"
+    ]
+  },
+  {
+    "id": 128,
+    "question": "128) Standards on responsibilities of doctors in management and governance suggest that doctors should:",
+    "correct": "Understand their leadership and accountability roles in systems of care",
+    "incorrect": [
+      "Avoid all management involvement",
+      "Leave all safety issues to administrators only",
+      "Focus only on marketing services"
+    ]
+  },
+  {
+    "id": 129,
+    "question": "129) Why is good prescribing practice emphasized in modern standards?",
+    "correct": "To support safe and effective medicine use",
+    "incorrect": [
+      "To maximize prescription volume",
+      "To avoid documentation",
+      "To replace diagnosis"
+    ]
+  },
+  {
+    "id": 130,
+    "question": "130) Guidance on managing patient records primarily supports:",
+    "correct": "Accurate, confidential, and accountable clinical documentation",
+    "incorrect": [
+      "Commercial product placement",
+      "Reduced need for consent",
+      "More aggressive advertising"
+    ]
+  },
+  {
+    "id": 131,
+    "question": "131) Statements on the use of the internet and electronic communication in medicine mainly address:",
+    "correct": "Professional conduct in digital communication",
+    "incorrect": [
+      "Social media popularity",
+      "Replacing face-to-face consent always",
+      "Avoiding documentation entirely"
+    ]
+  },
+  {
+    "id": 132,
+    "question": "132) Why are standards about ending a doctor-patient relationship important?",
+    "correct": "They help ensure transitions are handled ethically and safely",
+    "incorrect": [
+      "They encourage abrupt abandonment",
+      "They exist only for marketing reasons",
+      "They remove the need for records"
+    ]
+  },
+  {
+    "id": 133,
+    "question": "133) Disclosure of harm is most closely aligned with the principle of:",
+    "correct": "Candor and openness when things go wrong",
+    "incorrect": [
+      "Commercial confidentiality",
+      "Competitive secrecy",
+      "Procedural avoidance"
+    ]
+  },
+  {
+    "id": 134,
+    "question": "134) Standards on advertising in healthcare are mainly intended to ensure advertising is:",
+    "correct": "Professional and not misleading",
+    "incorrect": [
+      "Emotionally manipulative",
+      "Free from any regulation",
+      "Focused only on volume growth"
+    ]
+  },
+  {
+    "id": 135,
+    "question": "135) A standard on unprofessional behavior suggests that:",
+    "correct": "Professionalism includes both conduct and character in practice",
+    "incorrect": [
+      "Technical skill alone is enough",
+      "Patient rights are secondary",
+      "Records are optional"
+    ]
+  },
+  {
+    "id": 136,
+    "question": "136) Standards on medical certification matter because clinicians must:",
+    "correct": "Provide truthful and responsible certification",
+    "incorrect": [
+      "Sign any requested form without review",
+      "Avoid documenting facts",
+      "Delegate certification to untrained staff"
+    ]
+  },
+  {
+    "id": 137,
+    "question": "137) Sexual boundaries and professional boundaries in the doctor-patient relationship are addressed separately to emphasize:",
+    "correct": "Protection of vulnerable patients and maintenance of trust",
+    "incorrect": [
+      "Greater marketing freedom",
+      "Elimination of informed consent",
+      "Exclusive hospital policy concerns"
+    ]
+  },
+  {
+    "id": 138,
+    "question": "138) \"Providing care to yourself\" is included in standards because clinician wellbeing affects:",
+    "correct": "Professional performance and patient safety",
+    "incorrect": [
+      "Advertising reach",
+      "Building maintenance",
+      "Research funding only"
+    ]
+  },
+  {
+    "id": 139,
+    "question": "139) Guidance on doctors and health-related commercial organizations is mainly concerned with:",
+    "correct": "Conflicts of interest",
+    "incorrect": [
+      "Pharmacokinetics",
+      "Community surveillance",
+      "Mental state examination"
+    ]
+  },
+  {
+    "id": 140,
+    "question": "140) Delegation and referral standards are important because the doctor remains responsible for:",
+    "correct": "Ensuring safe and appropriate transfer of care",
+    "incorrect": [
+      "Avoiding all teamwork",
+      "Ignoring follow-up needs",
+      "Promoting private business interests"
+    ]
+  },
+  {
+    "id": 141,
+    "question": "141) Informed consent is best understood as:",
+    "correct": "A process of shared decision-making and patient authorization",
+    "incorrect": [
+      "A signature only",
+      "A routine administrative shortcut",
+      "A substitute for explanation"
+    ]
+  },
+  {
+    "id": 142,
+    "question": "142) Confidentiality is grouped with integrity and truthfulness because together they sustain:",
+    "correct": "Trust in the clinician-patient relationship",
+    "incorrect": [
+      "Faster billing cycles",
+      "More referrals only",
+      "Larger advertising audiences"
+    ]
+  },
+  {
+    "id": 143,
+    "question": "143) Good practice in handling patient information requires:",
+    "correct": "Respect for privacy and appropriate disclosure controls",
+    "incorrect": [
+      "Sharing all data with anyone involved loosely",
+      "Recording only abnormal findings",
+      "Avoiding electronic records entirely"
+    ]
+  },
+  {
+    "id": 144,
+    "question": "144) Which principle best links record management and patient safety?",
+    "correct": "Accurate documentation supports continuity and safe decisions",
+    "incorrect": [
+      "Records are mainly for advertising",
+      "Records replace communication",
+      "Records are optional if memory is good"
+    ]
+  },
+  {
+    "id": 145,
+    "question": "145) In digital communication with patients, a doctor should prioritize:",
+    "correct": "Professionalism, confidentiality, and clarity",
+    "incorrect": [
+      "Humor over accuracy",
+      "Public visibility",
+      "Speed over safety always"
+    ]
+  },
+  {
+    "id": 146,
+    "question": "146) Seeking patient consent before investigations and procedures mainly reflects:",
+    "correct": "Respect for autonomy and safe practice",
+    "incorrect": [
+      "Defensive medicine only",
+      "Administrative ritual only",
+      "Research publication strategy"
+    ]
+  },
+  {
+    "id": 147,
+    "question": "147) Infection prevention and control should be applied:",
+    "correct": "In all patient interactions",
+    "incorrect": [
+      "Only during surgery",
+      "Only in intensive care",
+      "Only when infection is confirmed"
+    ]
+  },
+  {
+    "id": 148,
+    "question": "148) Hand hygiene is emphasized because it:",
+    "correct": "Helps prevent spread of infection",
+    "incorrect": [
+      "Replaces aseptic technique entirely",
+      "Is needed only after procedures",
+      "Matters only in operating rooms"
+    ]
+  },
+  {
+    "id": 149,
+    "question": "149) Personal protective equipment should be used as part of:",
+    "correct": "Infection prevention and control",
+    "incorrect": [
+      "Medical advertising standards",
+      "Research ethics only",
+      "Community demographic surveys"
+    ]
+  },
+  {
+    "id": 150,
+    "question": "150) Safe disposal of clinical waste and needles is important primarily to:",
+    "correct": "Reduce infection risk and sharps injury",
+    "incorrect": [
+      "Improve hospital publicity",
+      "Support telemedicine growth",
+      "Replace surveillance systems"
+    ]
+  },
+  {
+    "id": 151,
+    "question": "151) The standards book's references to infection prevention and control suggest that safe practice requires:",
+    "correct": "Consistent system-wide infection control measures",
+    "incorrect": [
+      "Only individual improvisation",
+      "No guidelines if experience is high",
+      "Restricting care to low-risk patients"
+    ]
+  },
+  {
+    "id": 152,
+    "question": "152) CPD is important because professional competence:",
+    "correct": "Must be maintained over time",
+    "incorrect": [
+      "Is fixed at graduation",
+      "Depends only on age",
+      "Replaces team learning"
+    ]
+  },
+  {
+    "id": 153,
+    "question": "153) The PDSA cycle is best used for:",
+    "correct": "Structured quality improvement",
+    "incorrect": [
+      "Diagnostic imaging only",
+      "Billing management only",
+      "Advertising campaigns only"
+    ]
+  },
+  {
+    "id": 154,
+    "question": "154) Learning from one's own and others' errors is intended to create:",
+    "correct": "A culture of safety",
+    "incorrect": [
+      "A blame culture",
+      "Competitive secrecy",
+      "Reduced documentation"
+    ]
+  },
+  {
+    "id": 155,
+    "question": "155) Quality assurance and quality improvement differ in that quality improvement focuses more on:",
+    "correct": "Ongoing change to enhance care processes",
+    "incorrect": [
+      "Ignoring measurement",
+      "Eliminating standards",
+      "Increasing advertising exposure"
+    ]
+  },
+  {
+    "id": 156,
+    "question": "156) Human factors in healthcare are relevant because errors may arise from:",
+    "correct": "Individual, team, organizational, and system issues",
+    "incorrect": [
+      "Only patient behavior",
+      "Only drug cost",
+      "Only public relations mistakes"
+    ]
+  },
+  {
+    "id": 157,
+    "question": "157) Lifelong learning is best viewed as:",
+    "correct": "A professional responsibility to keep improving competence",
+    "incorrect": [
+      "An optional hobby",
+      "A punishment after errors",
+      "Only a requirement for specialists"
+    ]
+  },
+  {
+    "id": 158,
+    "question": "158) Metacognition improves professional learning mainly by helping learners:",
+    "correct": "Reflect on and regulate how they learn",
+    "incorrect": [
+      "Memorize without understanding",
+      "Avoid feedback permanently",
+      "Ignore learning goals"
+    ]
+  },
+  {
+    "id": 159,
+    "question": "159) Guidance on conflicts of interest in medicine exists mainly to protect:",
+    "correct": "Independent professional judgment",
+    "incorrect": [
+      "Drug sales volume",
+      "Personal brand image only",
+      "Administrative convenience only"
+    ]
+  },
+  {
+    "id": 160,
+    "question": "160) Relationships with industry should be handled carefully because they may:",
+    "correct": "Influence prescribing and clinical judgment",
+    "incorrect": [
+      "Automatically improve ethics",
+      "Replace evidence-based practice",
+      "Eliminate the need for consent"
+    ]
+  },
+  {
+    "id": 161,
+    "question": "161) Professional boundaries in the doctor-patient relationship are important primarily to:",
+    "correct": "Prevent exploitation and preserve trust",
+    "incorrect": [
+      "Increase personal influence",
+      "Allow favoritism",
+      "Reduce documentation duties"
+    ]
+  },
+  {
+    "id": 162,
+    "question": "162) Duty of candour requires clinicians to be:",
+    "correct": "Open and honest when things go wrong",
+    "incorrect": [
+      "Silent until litigation begins",
+      "Focused only on reputation control",
+      "Dismissive of patient concerns"
+    ]
+  },
+  {
+    "id": 163,
+    "question": "163) Advocacy in professional practice is most consistent with:",
+    "correct": "Acting to support patient and community wellbeing within ethical limits",
+    "incorrect": [
+      "Promoting any commercial sponsor",
+      "Ignoring vulnerable groups",
+      "Avoiding collaboration"
+    ]
+  },
+  {
+    "id": 164,
+    "question": "164) Which pair best shows how the two PDFs complement each other?",
+    "correct": "One defines competencies; the other provides professional standards and reference-based practice guidance",
+    "incorrect": [
+      "Both focus only on laboratory science",
+      "One replaces the need for ethics; the other replaces patient care",
+      "Both are only about specialist registration"
+    ]
+  },
+  {
+    "id": 165,
+    "question": "165) A clinician who seeks informed consent, documents clearly, communicates empathetically, and prescribes safely is integrating:",
+    "correct": "Competency framework expectations with professional standards",
+    "incorrect": [
+      "Only leadership principles",
+      "Only community screening skills",
+      "Only research methods"
+    ]
+  },
+  {
+    "id": 166,
+    "question": "166) Which concept appears in both documents as part of improving care quality?",
+    "correct": "CPD and quality improvement",
+    "incorrect": [
+      "Tourism policy",
+      "Construction management",
+      "Entertainment marketing"
+    ]
+  },
+  {
+    "id": 167,
+    "question": "167) Which statement best reflects current guideline-based medical professionalism?",
+    "correct": "Doctors should combine ethical care, evidence use, communication, safety, and lifelong learning",
+    "incorrect": [
+      "Technical skill alone is sufficient",
+      "Consent is optional in routine care",
+      "Advertising skill is the main professional metric"
+    ]
+  },
+  {
+    "id": 168,
+    "question": "168) A student who reports an incident, analyzes contributing factors, and tests a change using PDSA is demonstrating:",
+    "correct": "Safety culture and quality improvement",
+    "incorrect": [
+      "Boundary violation",
+      "Commercial advocacy",
+      "Diagnostic abandonment"
+    ]
+  },
+  {
+    "id": 169,
+    "question": "169) Which action best supports both patient autonomy and patient safety?",
+    "correct": "Confirm identity and obtain informed consent before procedures",
+    "incorrect": [
+      "Skip consent in urgent non-emergency cases",
+      "Use unexplained technical language",
+      "Avoid documentation to save time"
+    ]
+  },
+  {
+    "id": 170,
+    "question": "170) Why is communication with families and caregivers emphasized in the competency framework?",
+    "correct": "Because understanding, support, and shared care often depend on them",
+    "incorrect": [
+      "Because patients should not be involved",
+      "Because documentation becomes unnecessary",
+      "Because referrals can then be avoided always"
+    ]
+  },
+  {
+    "id": 171,
+    "question": "171) Which is the best example of a patient-centered approach?",
+    "correct": "Tailoring care to the patient's circumstances while promoting empowerment and continuity",
+    "incorrect": [
+      "Applying one plan to all patients regardless of context",
+      "Avoiding shared decisions",
+      "Prioritizing convenience over safety"
+    ]
+  },
+  {
+    "id": 172,
+    "question": "172) Which is the best example of a holistic approach?",
+    "correct": "Considering cultural and additional dimensions affecting health",
+    "incorrect": [
+      "Treating laboratory values only",
+      "Ignoring psychosocial context",
+      "Excluding family concerns automatically"
+    ]
+  },
+  {
+    "id": 173,
+    "question": "173) Which is the best example of a comprehensive approach?",
+    "correct": "Managing multiple simultaneous acute and chronic health problems",
+    "incorrect": [
+      "Limiting care to one complaint per visit by rule",
+      "Ignoring comorbidities",
+      "Referring every case immediately without assessment"
+    ]
+  },
+  {
+    "id": 174,
+    "question": "174) Which situation most clearly requires interprofessional collaboration?",
+    "correct": "A vulnerable patient needing medical, psychosocial, legal, and community support",
+    "incorrect": [
+      "A healthy volunteer filling a simple anonymous survey only",
+      "A single blood pressure measurement in isolation",
+      "A physician working entirely without documentation"
+    ]
+  },
+  {
+    "id": 175,
+    "question": "175) Which practice best reflects antimicrobial stewardship?",
+    "correct": "Use antimicrobials according to national guidelines and avoid overuse",
+    "incorrect": [
+      "Prescribe broad-spectrum agents for all fever cases",
+      "Continue antibiotics without review",
+      "Ignore resistance concerns"
+    ]
+  },
+  {
+    "id": 176,
+    "question": "176) Which statement best reflects modern professional self-regulation?",
+    "correct": "Recognize limitations, seek help, and protect patient safety",
+    "incorrect": [
+      "Never ask for help under any circumstances",
+      "Hide uncertainty from supervisors",
+      "Refuse peer support"
+    ]
+  },
+  {
+    "id": 177,
+    "question": "177) Why is evidence-based practice emphasized in the framework?",
+    "correct": "Because clinicians should use literature and research methods to answer clinical questions",
+    "incorrect": [
+      "Because tradition always outweighs evidence",
+      "Because research is only for academics, not clinicians",
+      "Because statistics replace judgment completely"
+    ]
+  },
+  {
+    "id": 178,
+    "question": "178) Which action best demonstrates accountability to the profession and society?",
+    "correct": "Improving service quality while balancing individual care with social justice and the common good",
+    "incorrect": [
+      "Focusing only on personal gain",
+      "Ignoring community health needs",
+      "Avoiding quality improvement work"
+    ]
+  },
+  {
+    "id": 179,
+    "question": "179) Which statement best captures the role of lifelong learning in medical practice?",
+    "correct": "Competence must be maintained through CPD, planned learning, focus, and metacognition",
+    "incorrect": [
+      "Learning ends at graduation",
+      "Reading one guideline once is sufficient for a career",
+      "Reflection has no value once licensed"
+    ]
+  },
+  {
+    "id": 180,
+    "question": "180) The strongest overall message from both PDFs is that a competent doctor should be:",
+    "correct": "Clinically capable, ethical, communicative, safe, collaborative, accountable, and committed to lifelong learning",
+    "incorrect": [
+      "Technically skilled but unconcerned with ethics",
+      "Focused mainly on administration and advertising",
+      "Independent from all teams and guidelines"
+    ]
+  },
+  {
+    "id": 181,
+    "question": "181) An elderly patient with terminal cancer clearly states they wish to cease chemotherapy to spend their remaining time at home. The medical team believes continuing treatment could extend life by two months, but they respect the patient's request. This action primarily demonstrates:",
+    "correct": "Autonomy by respecting the patient's right to make decisions about their own body.",
+    "incorrect": [
+      "Beneficence by prioritizing the quality of life over duration.",
+      "Non-maleficence by avoiding the side effects of chemotherapy.",
+      "Justice by redistributing oncology resources to patients with better prognoses."
+    ]
+  },
+  {
+    "id": 182,
+    "question": "182) During a routine consultation, a physician proactively discusses an \"advance care plan\" with a patient, meticulously documenting their specific healthcare wishes for future scenarios where they might lack capacity. This proactive documentation is a requirement of:",
+    "correct": "Protecting patient autonomy.",
+    "incorrect": [
+      "Navigating the limits of justice.",
+      "Ensuring evidence-based beneficence.",
+      "Determining the \"Do no harm\" threshold."
+    ]
+  },
+  {
+    "id": 183,
+    "question": "183) A clinical lead reviews several competing treatment protocols for a patient with a complex infection. They choose the protocol that offers the highest probability of a full recovery, despite it being more labor-intensive for the staff. This decision is driven by:",
+    "correct": "The principle of Beneficence to act in the patient's best interest.",
+    "incorrect": [
+      "The duty of Justice to provide equal care.",
+      "The principle of Non-maleficence to avoid clinical errors.",
+      "The Standard of Practice regarding documentation."
+    ]
+  },
+  {
+    "id": 184,
+    "question": "184) A public health doctor organizes a voluntary vaccination drive and health education seminar in an underserved province. Under which ethical pillar does this effort to improve community wellness fall?",
+    "correct": "Beneficence",
+    "incorrect": [
+      "Autonomy",
+      "Justice",
+      "Non-maleficence"
+    ]
+  },
+  {
+    "id": 185,
+    "question": "185) A surgeon evaluates a patient for an elective cosmetic procedure but decides to decline the case because the patient's underlying medical conditions create a high risk of surgical complications that outweigh any aesthetic gain. This is an application of:",
+    "correct": "Non-maleficence",
+    "incorrect": [
+      "Autonomy",
+      "Distributive Justice",
+      "Professional Accountability"
+    ]
+  },
+  {
+    "id": 186,
+    "question": "186) A hospital committee decides to immediately suspend the use of a specific medical device after two patients reported minor burns. This swift action to prevent further injury represents:",
+    "correct": "The application of Non-maleficence.",
+    "incorrect": [
+      "Due process under the principle of Justice.",
+      "Beneficence through resource allocation.",
+      "Deontological duty to the institution."
+    ]
+  },
+  {
+    "id": 187,
+    "question": "187) A health administrator is tasked with allocating a new shipment of high-quality diagnostic equipment. They ensure that the equipment is distributed based on clinical need rather than the patient's ability to pay or social status. This is an example of:",
+    "correct": "Justice",
+    "incorrect": [
+      "Beneficence",
+      "Autonomy",
+      "Professional Identity"
+    ]
+  },
+  {
+    "id": 188,
+    "question": "188) When a public hospital faces a shortage of intensive care beds, the Ethics Committee establishes a \"due process\" protocol to determine admission criteria. This effort to find a fair limit on healthcare is defined as:",
+    "correct": "Navigating Justice.",
+    "incorrect": [
+      "Maximizing Beneficence.",
+      "Ensuring Non-maleficence.",
+      "Protecting Autonomy."
+    ]
+  },
+  {
+    "id": 189,
+    "question": "189) Under the 2016 Law, which of the following is the absolute legal prerequisite for a health professional to commence practice in Cambodia?",
+    "correct": "Valid registration with the appropriate Professional Council and a valid license.",
+    "incorrect": [
+      "A university degree and a recommendation from a senior doctor.",
+      "Completion of a clinical internship and a workshop certificate.",
+      "A clean criminal record and membership in a medical association."
+    ]
+  },
+  {
+    "id": 190,
+    "question": "190) The Law on the Regulation of Health Practitioners 2016 was enacted to ensure that all practitioners meet which three specific criteria?",
+    "correct": "Qualified, Competent, and Legally Authorized.",
+    "incorrect": [
+      "Academic, Financial, and Ethical.",
+      "Experienced, Supervised, and Local.",
+      "Insured, Licensed, and Nominated."
+    ]
+  },
+  {
+    "id": 191,
+    "question": "191) A clinic owner permits an unlicensed medical assistant to diagnose patients and write prescriptions during peak hours, noting that the assistant has \"ten years of experience.\" What is the legal status of this arrangement?",
+    "correct": "It is illegal; the supervising doctor remains legally and professionally responsible.",
+    "incorrect": [
+      "It is legal if the supervising doctor co-signs the prescriptions later.",
+      "It is legal under the \"Emergency Exception\" of the 2016 Law.",
+      "It is illegal; however, only the assistant can be prosecuted."
+    ]
+  },
+  {
+    "id": 192,
+    "question": "192) If a practitioner is found to be practicing beyond their authorized scope or in a manner that endangers patient safety, which of the following represents a potential legal outcome under the 2016 Law?",
+    "correct": "License suspension or revocation, fine, or imprisonment.",
+    "incorrect": [
+      "Mandatory transfer to a rural health center.",
+      "A public apology on the Ministry of Health website.",
+      "Automatic requirement to retake medical school exams."
+    ]
+  },
+  {
+    "id": 193,
+    "question": "193) A physician is highly skilled in a specific advanced procedure through self-study and unofficial observation. However, the Medical Council has not granted them the specific authorization to perform it. Which regulatory principle applies here?",
+    "correct": "Competence does not equal permission; practice must be authorized.",
+    "incorrect": [
+      "Competence equals permission to practice.",
+      "\"Good intention\" overrides the need for formal licensing.",
+      "Authorization is only required for practitioners in the public sector."
+    ]
+  },
+  {
+    "id": 194,
+    "question": "194) Which entity is primarily empowered by the 2016 Law to hold health practitioners accountable for professional misconduct and to manage licensing?",
+    "correct": "Professional Councils (e.g., Medical Council of Cambodia).",
+    "incorrect": [
+      "The National Assembly.",
+      "The Ministry of Interior.",
+      "The Hospital Management Committee."
+    ]
+  },
+  {
+    "id": 195,
+    "question": "195) A doctor provides medical services in a remote village without a license, arguing that their \"good intentions\" to help the poor should exempt them from the 2016 Law. How does the law address this?",
+    "correct": "Good intention is not enough; practice must be legal, competent, and authorized.",
+    "incorrect": [
+      "Intention is a valid defense against licensing requirements.",
+      "The law only applies to practitioners who charge a fee for services.",
+      "Practice is legal if the village chief provides a written waiver."
+    ]
+  },
+  {
+    "id": 196,
+    "question": "196) In the 2024 regulatory framework, the \"Scope of Practice\" is defined by which three essential pillars?",
+    "correct": "Educated, Competent, and Authorized.",
+    "incorrect": [
+      "University degree, Residency, and Internship.",
+      "Knowledgeable, Efficient, and Ethical.",
+      "Nominated, Qualified, and Licensed."
+    ]
+  },
+  {
+    "id": 197,
+    "question": "197) Dr. Nita, a general practitioner, attends a two-day \"filler workshop\" and begins performing cosmetic injections in her clinic. She does not hold a formal certification or Council authorization for cosmetic surgery. If a complication occurs, what is the primary regulatory failure?",
+    "correct": "Violation of the Scope of Practice by acting without formal authorization.",
+    "incorrect": [
+      "Lack of high-quality equipment in the private clinic.",
+      "Failure to provide the patient with a refund for the complication.",
+      "Inadequate communication regarding the price of the procedure."
+    ]
+  },
+  {
+    "id": 198,
+    "question": "198) What is the legal and professional definition of the \"Standard of Practice\" according to the 2024 guidelines?",
+    "correct": "The minimum acceptable level of professional performance.",
+    "incorrect": [
+      "The highest possible clinical outcome achievable in modern medicine.",
+      "The average performance of practitioners within a specific province.",
+      "Following international guidelines regardless of local Cambodian laws."
+    ]
+  },
+  {
+    "id": 199,
+    "question": "199) A General Practitioner (GP) is presented with a patient showing symptoms of a rare neurodegenerative disease. According to the 2024 Standards, the GP's primary duty is to:",
+    "correct": "Refer the patient to a specialist when the case exceeds their competence.",
+    "incorrect": [
+      "Attempt a trial of medication to see if the patient improves.",
+      "Conduct independent research and treat the patient to build competence.",
+      "Ask the patient to wait until the GP completes a relevant training course."
+    ]
+  },
+  {
+    "id": 200,
+    "question": "200) Which of the following is a mandatory component of the 2024 Standard of Practice?",
+    "correct": "Maintaining accurate and timely documentation of patient care.",
+    "incorrect": [
+      "Achieving the highest possible clinical outcome for every patient.",
+      "Marketing clinical success stories on personal social media pages.",
+      "Using the most expensive medications to ensure the best care."
+    ]
+  },
+
+
+
+  {
+    "id": 201,
+    "question": "201) Dr. Vannak, a GP in a rural hospital with no surgeon, encounters a patient with a ruptured appendix. The referral will take 4 hours, and the patient is unstable. Dr. Vannak has only observed this surgery. Which action aligns with the 2024 professional standards?",
+    "correct": "Stabilize the patient, seek real-time remote advice from a surgeon, and refer immediately.",
+    "incorrect": [
+      "Immediately attempt the surgery as \"emergency necessity\" always overrides the law.",
+      "Delegate the surgery to a senior nurse who has more years of experience.",
+      "Perform the surgery alone but only if the family signs a liability waiver."
+    ]
+  },
+  {
+    "id": 202,
+    "question": "202) The 2024 Standards of Practice are designed to ensure that healthcare provided in Cambodia is:",
+    "correct": "Safe, effective, ethical, and of high quality for all.",
+    "incorrect": [
+      "Primarily focused on the financial sustainability of the hospital.",
+      "Reserved for those who can provide informed consent.",
+      "Exclusive to urban centers with specialized equipment."
+    ]
+  },
+  {
+    "id": 203,
+    "question": "203) Who determines the \"Scope of Practice\" for a health professional in Cambodia?",
+    "correct": "Laws, Professional/Medical Councils, and formal Education/Training.",
+    "incorrect": [
+      "The practitioner themselves based on their years of experience.",
+      "The patient's family based on their specific healthcare needs.",
+      "The Director of the hospital based on daily staffing needs."
+    ]
+  },
+  {
+    "id": 204,
+    "question": "204) Dara, a Year 6 medical student, is left alone in a ward. A patient's family demands he prescribe a sedative. Dara is unsure of the dosage and his authority. His professional responsibility is to:",
+    "correct": "Know his limitations, refuse to act beyond his scope, and seek immediate supervision.",
+    "incorrect": [
+      "Prescribe the medication to prevent family anger.",
+      "Ask a medical assistant to sign the prescription for him.",
+      "Guess the dosage based on previous observations of the doctor."
+    ]
+  },
+  {
+    "id": 205,
+    "question": "205) In the event of a medical error involving a student acting under the \"verbal instruction\" of a busy supervisor, who holds the ultimate legal and professional accountability?",
+    "correct": "The supervising doctor, as delegation does not transfer responsibility.",
+    "incorrect": [
+      "The student, as they performed the physical act.",
+      "The patient, for agreeing to be treated by a student.",
+      "The university where the student is enrolled."
+    ]
+  },
+  {
+    "id": 206,
+    "question": "206) A physician posts a photo of a rare skin condition on a public Facebook group to discuss it with colleagues, leaving the patient's face visible. This is:",
+    "correct": "A violation of digital professionalism and patient confidentiality.",
+    "incorrect": [
+      "Acceptable, as it contributes to medical education.",
+      "Commendable, as it builds the doctor's professional image.",
+      "Acceptable only if the doctor does not name the hospital."
+    ]
+  },
+  {
+    "id": 207,
+    "question": "207) A resident uses a WhatsApp group to mock a senior professor's surgical technique. What are the potential professional consequences of this digital behavior?",
+    "correct": "Loss of trust, harm to professional identity, and potential disciplinary action.",
+    "incorrect": [
+      "Promotion for demonstrating critical thinking.",
+      "No consequences, as social media is considered \"private\" behavior.",
+      "A requirement to lead the next surgical seminar."
+    ]
+  },
+  {
+    "id": 208,
+    "question": "208) A practitioner is asked to perform a lumbar puncture but has not performed one in three years and feels \"rusty.\" Following the \"Clinical Reflection\" logic, the correct sequence of actions is:",
+    "correct": "Ask for supervision, consult a senior, or refer appropriately.",
+    "incorrect": [
+      "Attempt the procedure to regain the skill, then document any errors.",
+      "Delegate the procedure to a junior intern to observe their technique.",
+      "Tell the patient the procedure is unnecessary to avoid the risk."
+    ]
+  },
+  {
+    "id": 209,
+    "question": "209) Dr. Sarin is a general practitioner at a rural health center. A patient has a severe limb injury requiring orthopedic surgery. The nearest surgeon is five hours away. Although Dr. Sarin observed a similar operation during internship, he has never performed it independently. The patient's family asks him to \"just try\" the surgery to avoid the transfer. According to the 2024 Scope and Standard of Practice and the 2016 Law on the Regulation of Health Practitioners in Cambodia, what is the most professional and legally appropriate action?",
+    "correct": "Stabilize the patient and urgently refer them to the provincial hospital because the procedure is beyond his competence and authorized scope.",
+    "incorrect": [
+      "Perform the surgery to reduce further pain and act in the patient's best interest (Beneficence).",
+      "Attempt the surgery because the patient's family has given consent (Autonomy).",
+      "Perform the surgery and document the lack of an available specialist to avoid legal responsibility."
+    ]
+  },
+  {
+    "id": 210,
+    "question": "210) Which of the following is an identified consequence of \"Poor Practice\" beyond legal imprisonment?",
+    "correct": "Loss of Trust and Harm to Patients.",
+    "incorrect": [
+      "Increased clinic revenue due to faster patient turnover.",
+      "Automatic promotion to an administrative role.",
+      "Exemption from future professional development requirements."
+    ]
+  },
+  {
+    "id": 211,
+    "question": "211) Utilitarianism focuses on:",
+    "correct": "The consequences of actions and maximizing overall good",
+    "incorrect": [
+      "Following rules and obligations",
+      "Developing good character traits",
+      "Respecting patient choices"
+    ]
+  },
+  {
+    "id": 212,
+    "question": "212) Deontology is best described as:",
+    "correct": "Ethics based on duties and moral rules",
+    "incorrect": [
+      "Ethics based on the greatest happiness principle",
+      "Ethics based on personal virtues",
+      "Ethics based on evidence-based medicine"
+    ]
+  },
+  {
+    "id": 213,
+    "question": "213) Virtue ethics focuses on:",
+    "correct": "The moral character of the individual",
+    "incorrect": [
+      "The consequences of actions",
+      "The duties of the healthcare provider",
+      "Following institutional policies, clinical protocols and rules"
+    ]
+  },
+  {
+    "id": 214,
+    "question": "214) An ethical dilemma is:",
+    "correct": "A situation where two or more ethical principles conflict",
+    "incorrect": [
+      "A situation where clinical guidelines offer a solution",
+      "A disagreement between a patient and a doctor about treatment preferences",
+      "A case that can be solved by following hospital policies"
+    ]
+  },
+  {
+    "id": 215,
+    "question": "215) Which of the following scenarios is an example of an ethical dilemma?",
+    "correct": "A patient refuses chemotherapy, but their family insists the doctor proceed with treatment.",
+    "incorrect": [
+      "A patient requests their medical records and the clinic provides them as required by law.",
+      "A physician completes a referral to a specialist as requested by the patient.",
+      "A nurse notices a patient is in severe pain but has no standing orders for pain relief."
+    ]
+  },
+  {
+    "id": 216,
+    "question": "216) A doctor delegates a procedure to a junior colleague who is not fully competent to perform it independently. The patient is harmed. What is the MOST appropriate judgment regarding responsibility?",
+    "correct": "Responsibility lies mainly with the delegating doctor for inappropriate delegation and supervision",
+    "incorrect": [
+      "Responsibility lies mainly with the junior colleague who performed the procedure",
+      "Responsibility is shared equally between the doctor and the junior colleague",
+      "Responsibility lies with the system rather than individuals"
+    ]
+  },
+  {
+    "id": 217,
+    "question": "217) Two patients need dialysis, but only one machine is available. One patient has a significantly higher chance of survival with treatment. What is the MOST ethically justifiable approach?",
+    "correct": "Allocate the machine to the patient with the better prognosis",
+    "incorrect": [
+      "Treat the patient who arrived first to ensure fairness in access",
+      "Divide treatment time equally between both patients",
+      "Select randomly to avoid bias",
+      "Prioritize the patient who is younger who has higher chance of survival contributing to more social benefits in the long run"
+    ]
+  },
+  {
+    "id": 218,
+    "question": "218) A conscious adult patient is assessed to have decision-making capacity and refuses a recommended life-saving surgery after receiving adequate information. The patient's family strongly disagrees and insists that the surgery should proceed. What is the MOST appropriate action?",
+    "correct": "Respect the patient's decision after confirming capacity and ensuring informed refusal",
+    "incorrect": [
+      "Proceed with surgery in the patient's best interest despite refusal",
+      "Delay the decision and negotiate with the family until agreement is reached",
+      "Seek legal intervention to override the patient's refusal",
+      "Allow the family to decide, as they will provide ongoing care"
+    ]
+  },
+  {
+    "id": 219,
+    "question": "219) In a busy hospital setting, many doctors routinely provide only brief explanations before procedures due to time constraints. A junior doctor adopts this practice without ensuring that patients fully understand the risks and alternatives. Which statement is the MOST accurate ethical judgment?",
+    "correct": "Unethical despite being common, as it compromises valid informed consent",
+    "incorrect": [
+      "Acceptable because it reflects common practice in the institution",
+      "Acceptable if patients do not raise concerns or complaints",
+      "Justifiable in high workload settings where efficiency is necessary",
+      "Acceptable if the procedure is low risk"
+    ]
+  },
+  {
+    "id": 220,
+    "question": "220) A doctor prescribes a chemotherapy drug that causes significant side effects but offers a high chance of survival. Which principle BEST justifies this action?",
+    "correct": "Beneficence",
+    "incorrect": [
+      "Autonomy",
+      "Non-maleficence",
+      "Justice"
+    ]
+  },
+  {
+    "id": 221,
+    "question": "221) A patient previously expressed refusal of a recommended surgery during a consultation. The patient is now unconscious and presents in an emergency where the same intervention is immediately required to save life. No family members are present, and no formal documentation of the prior refusal is available. What is the MOST appropriate action?",
+    "correct": "Proceed with life-saving treatment under the presumption of implied consent in emergencies",
+    "incorrect": [
+      "Respect the prior refusal and withhold treatment",
+      "Delay intervention until the patient regains capacity",
+      "Wait for family members to provide consent",
+      "Transfer the patient to another facility for further decision-making"
+    ]
+  },
+  {
+    "id": 222,
+    "question": "222) A licensed doctor appears in a commercial skincare advertisement wearing a white coat and presenting general information about skin health. The product is shown but not explicitly claimed to be superior or prescribed by the doctor. What is the MOST accurate ethical concern?",
+    "correct": "Potential misuse of professional identity for commercial influence and implicit endorsement",
+    "incorrect": [
+      "Acceptable if the information provided is accurate and not misleading",
+      "Acceptable if no direct endorsement or prescription is made",
+      "Acceptable if the activity occurs outside the clinical setting",
+      "Only problematic if the product is proven to be unsafe"
+    ]
+  },
+  {
+    "id": 223,
+    "question": "223) An elderly patient with confusion refuses treatment. It is unclear if they understand the situation. What is the BEST next step?",
+    "correct": "Assess decision-making capacity",
+    "incorrect": [
+      "Respect refusal immediately",
+      "Ignore refusal",
+      "Ask family to decide"
+    ]
+  },
+  {
+    "id": 224,
+    "question": "224) You see a colleague posting unprofessional content online about patients. What is the MOST appropriate action?",
+    "correct": "Privately address the colleague first",
+    "incorrect": [
+      "Ignore it",
+      "Publicly criticize them",
+      "Inform the head of department"
+    ]
+  },
+  {
+    "id": 225,
+    "question": "225) A doctor performs a procedure outside their formal training due to lack of specialists in a rural area. What is the BEST ethical judgment?",
+    "correct": "Justifiable only if within competence and necessity",
+    "incorrect": [
+      "Always acceptable in low-resource settings",
+      "Always unethical",
+      "Acceptable if patient consents"
+    ]
+  },
+  {
+    "id": 226,
+    "question": "226) A patient asks about their terminal diagnosis. The family asks the doctor not to tell them. What is the BEST approach?",
+    "correct": "Assess patient preference for information",
+    "incorrect": [
+      "Follow family request",
+      "Tell patient everything immediately",
+      "Avoid discussion"
+    ]
+  },
+  {
+    "id": 227,
+    "question": "227) Which of the following BEST explains the primary purpose of the Law on Regulation of Health Practitioners 2016 in Cambodia?",
+    "correct": "To protect the public by ensuring practitioners are qualified, competent, and fit to practice",
+    "incorrect": [
+      "To establish standardized procedures for registration, licensing, and disciplinary oversight of health practitioners",
+      "To strengthen the authority and independence of Medical Council of Cambodia in regulating doctors",
+      "To provide a legal framework for managing professional misconduct and complaints against healthcare providers"
+    ]
+  },
+  {
+    "id": 228,
+    "question": "228) A doctor possesses a valid medical doctor diploma recognized by the Ministry of Health and has registered with the Medical Council of Cambodia and currently is still applying for license. Which statement is MOST accurate?",
+    "correct": "The doctor cannot legally practice medicine independently",
+    "incorrect": [
+      "The doctor may legally practice under supervision",
+      "The doctor may practice only in public hospitals",
+      "The doctor may practice if patients are informed"
+    ]
+  },
+  {
+    "id": 229,
+    "question": "229) Which of the following BEST distinguishes \"registration\" from a \"health practitioner license\"?",
+    "correct": "Registration confirms professional identity, while the license authorizes practice",
+    "incorrect": [
+      "Registration is optional, while licensing is mandatory",
+      "Registration is issued by the Ministry of Health, while licenses are issued by Medical Council of Cambodia",
+      "Registration applies only to specialists"
+    ]
+  },
+  {
+    "id": 230,
+    "question": "230) A physician develops severe alcohol dependence that begins affecting clinical judgment and patient safety. Under the concept of fitness to practice in the Law on Regulation of Health Professionals 2016, what is the MOST appropriate concern?",
+    "correct": "Impairment affecting judgment and safe practice may render the physician unfit to practice professionally",
+    "incorrect": [
+      "The physician may continue practicing if clinical knowledge and technical skills remain adequate",
+      "Regulatory intervention is justified only if the physician has committed a criminal offense related to alcohol use",
+      "Personal health conditions should generally remain outside professional regulatory oversight unless patients formally complain"
+    ]
+  },
+  {
+    "id": 231,
+    "question": "231) Which of the following situations BEST represents professional misconduct?",
+    "correct": "A doctor knowingly issues a false medical certificate",
+    "incorrect": [
+      "A doctor continues working while experiencing fatigue and emotional exhaustion after repeated overnight duties",
+      "A doctor makes a prescribing error despite exercising reasonable clinical care and following accepted standards",
+      "A doctor adopts a different but evidence-supported treatment approach from that preferred by a senior colleague"
+    ]
+  },
+  {
+    "id": 232,
+    "question": "232) A patient complains that a physician repeatedly prescribed medications without proper examination. Which institution is MOST likely to address the concern first?",
+    "correct": "Medical Council of Cambodia",
+    "incorrect": [
+      "Ministry of Health",
+      "Hospital",
+      "Court"
+    ]
+  },
+  {
+    "id": 233,
+    "question": "233) Which institution is primarily responsible for issuing a Doctor of Medicine (MD) diploma in Cambodia?",
+    "correct": "Medical school",
+    "incorrect": [
+      "Ministry of Health",
+      "Medical Council of Cambodia",
+      "Cambodian Medical Association"
+    ]
+  },
+  {
+    "id": 234,
+    "question": "234) A health practitioner continues practicing despite repeated concerns that cognitive impairment is affecting clinical judgment and placing patients at risk. What ethical principle MOST strongly justifies regulatory intervention?",
+    "correct": "The duty to protect patient safety and maintain public trust in the healthcare profession",
+    "incorrect": [
+      "Respect for the doctor's autonomy, professional independence and right to continue working",
+      "The obligation to maintain collegial support and avoid stigmatizing impaired practitioners",
+      "The importance of preserving the practitioner's professional reputation"
+    ]
+  },
+  {
+    "id": 235,
+    "question": "235) Which of the following BEST reflects the relationship between medical qualification and licensure?",
+    "correct": "Licensure and regulation remain necessary even after graduation",
+    "incorrect": [
+      "A medical degree alone automatically grants lifelong authority to practice",
+      "Registration replaces the need for professional competence",
+      "Clinical experience alone is sufficient for legal practice"
+    ]
+  },
+  {
+    "id": 236,
+    "question": "236) A doctor unknowingly allows another person to use their expired license certificate to obtain employment in a clinic. Which concern is MOST relevant?",
+    "correct": "Risk of unlawful practice and erosion of public trust in professional regulation and licensure",
+    "incorrect": [
+      "Failure to maintain adequate oversight of professional credentials, potentially compromising patient safety",
+      "Primarily an employment issue that should be resolved internally by the clinic administration",
+      "A minor administrative lapse unless direct patient harm can be demonstrated"
+    ]
+  },
+  {
+    "id": 237,
+    "question": "237) Which of the following BEST reflects the relationship between medical qualification and licensure?",
+    "correct": "Graduation with a MD diploma establishes academic qualification, while registration and licensure are still required for lawful professional practice",
+    "incorrect": [
+      "A medical degree is generally sufficient for independent practice unless concerns about misconduct later arise",
+      "Continued clinical experience may substitute for formal registration and renewal requirements once competence is established",
+      "Licensure primarily confirms completion of medical education rather than ongoing professional accountability and fitness to practice"
+    ]
+  },
+  {
+    "id": 238,
+    "question": "238) Which of the following BEST describes the ethical significance of licensing and professional regulation?",
+    "correct": "They help ensure minimum standards of competence, accountability, and patient safety in professional practice",
+    "incorrect": [
+      "They provide a structured system for recognizing qualified practitioners and maintaining public confidence in the profession",
+      "They primarily serve to protect the professional autonomy and social status of healthcare practitioners",
+      "They function mainly as administrative mechanisms for monitoring workforce participation and legal compliance"
+    ]
+  },
+  {
+    "id": 239,
+    "question": "239) A doctor posts online that professional regulation is unnecessary because \"patients can judge competence themselves.\" What is the STRONGEST counterargument?",
+    "correct": "Patients and the public may not have sufficient expertise to independently assess professional competence, safety, and ethical practice",
+    "incorrect": [
+      "Professional regulation is necessary because healthcare decisions should be determined primarily by regulatory authorities rather than patient judgment",
+      "Public trust in healthcare depends mainly on maintaining the reputation and authority of the medical profession",
+      "Licensing and regulation are important mainly because they help standardize administrative and legal oversight of healthcare practice"
+    ]
+  },
+  {
+    "id": 240,
+    "question": "240) A physician submits faked continuing professional development (CPD) certificates to renew a professional license. Which professional attribute is MOST directly violated?",
+    "correct": "Integrity",
+    "incorrect": [
+      "Accountability",
+      "Commitment to excellence",
+      "Professional responsibility"
+    ]
+  },
+  {
+    "id": 241,
+    "question": "241) A physician is asked to treat a patient outside the physician's approved scope of practice. What is the most appropriate action?",
+    "correct": "Refer the patient to a qualified practitioner",
+    "incorrect": [
+      "Perform the procedure to avoid delay",
+      "Allow a nurse to perform the procedure independently",
+      "Perform the procedure after obtaining verbal consent"
+    ]
+  },
+  {
+    "id": 242,
+    "question": "242) The primary purpose of professional regulation is to:",
+    "correct": "Protect public health and patient safety",
+    "incorrect": [
+      "Increase physician income",
+      "Promote hospital reputation",
+      "Reduce healthcare costs"
+    ]
+  },
+  {
+    "id": 243,
+    "question": "243) Which document establishes the ethical obligations of physicians?",
+    "correct": "Physicians' Code of Ethics",
+    "incorrect": [
+      "Hospital policy manual",
+      "Employment contract",
+      "Medical record"
+    ]
+  },
+  {
+    "id": 244,
+    "question": "244) A physician discloses confidential patient information without consent. This is justified only when:",
+    "correct": "Required by law or to prevent serious harm",
+    "incorrect": [
+      "The patient's relatives request it",
+      "The physician is curious",
+      "The patient has unpaid bills"
+    ]
+  },
+  {
+    "id": 245,
+    "question": "245) A physician accepts expensive gifts from a pharmaceutical company before prescribing its products. This is an example of:",
+    "correct": "Conflict of interest",
+    "incorrect": [
+      "Beneficence",
+      "Professional collaboration",
+      "Quality improvement"
+    ]
+  },
+  {
+    "id": 246,
+    "question": "246) Before an elective surgical procedure, informed consent requires:",
+    "correct": "Explanation of risks, benefits, and alternatives",
+    "incorrect": [
+      "Patient signature only",
+      "Family approval only",
+      "Nurse approval"
+    ]
+  },
+  {
+    "id": 247,
+    "question": "247) Which principle requires physicians to avoid causing unnecessary harm?",
+    "correct": "Non-maleficence",
+    "incorrect": [
+      "Justice",
+      "Fidelity",
+      "Accountability"
+    ]
+  },
+  {
+    "id": 248,
+    "question": "248) A physician intentionally falsifies a patient's medical record. This behavior is:",
+    "correct": "Professional misconduct",
+    "incorrect": [
+      "Acceptable if corrected later",
+      "Quality assurance",
+      "Ethical practice"
+    ]
+  },
+  {
+    "id": 249,
+    "question": "249) A licensed physician who changes workplace should:",
+    "correct": "Inform the appropriate regulatory authority if required",
+    "incorrect": [
+      "Continue working without notification",
+      "Notify only colleagues",
+      "Wait until license renewal"
+    ]
+  },
+  {
+    "id": 250,
+    "question": "250) Which action best demonstrates respect for patient autonomy?",
+    "correct": "Respecting an informed patient's decision",
+    "incorrect": [
+      "Choosing treatment without discussion",
+      "Following only family wishes",
+      "Refusing patient questions"
+    ]
+  },
+  {
+    "id": 251,
+    "question": "251) Practicing medicine without valid registration primarily violates:",
+    "correct": "Health professional regulations",
+    "incorrect": [
+      "Financial regulations",
+      "Hospital policy only",
+      "Insurance policy"
+    ]
+  },
+  {
+    "id": 252,
+    "question": "252) A physician notices a colleague repeatedly practicing while intoxicated. The most appropriate action is to:",
+    "correct": "Report through appropriate professional channels",
+    "incorrect": [
+      "Ignore the behavior",
+      "Discuss it with patients",
+      "Post it on social media"
+    ]
+  },
+  {
+    "id": 253,
+    "question": "253) Professional accountability means physicians are responsible for:",
+    "correct": "Their clinical decisions and professional conduct",
+    "incorrect": [
+      "Hospital profits only",
+      "Patient financial status",
+      "Government policy"
+    ]
+  },
+  {
+    "id": 254,
+    "question": "254) The best example of maintaining patient confidentiality is:",
+    "correct": "Accessing records only when involved in care",
+    "incorrect": [
+      "Discussing cases in elevators",
+      "Sharing records with friends",
+      "Posting anonymized photos without permission"
+    ]
+  },
+  {
+    "id": 255,
+    "question": "255) Which action best reflects professionalism?",
+    "correct": "Respecting patients regardless of social status",
+    "incorrect": [
+      "Accepting bribes for faster service",
+      "Refusing emergency patients",
+      "Ignoring clinical guidelines"
+    ]
+  },
+  {
+    "id": 256,
+    "question": "256) A physician makes a medication error. The most ethical response is to:",
+    "correct": "Inform the patient and manage the consequences appropriately",
+    "incorrect": [
+      "Hide the mistake",
+      "Blame the pharmacist",
+      "Alter the medical record"
+    ]
+  },
+  {
+    "id": 257,
+    "question": "257) Continuing professional development is primarily intended to:",
+    "correct": "Maintain and improve professional competence",
+    "incorrect": [
+      "Increase vacation time",
+      "Reduce working hours",
+      "Increase private income"
+    ]
+  },
+  {
+    "id": 258,
+    "question": "258) When treating a minor, informed consent is generally obtained from:",
+    "correct": "Parent or legal guardian (unless exceptions apply)",
+    "incorrect": [
+      "The media",
+      "Hospital director",
+      "Other patients"
+    ]
+  },
+  {
+    "id": 259,
+    "question": "259) Which principle promotes fair and equitable treatment of patients?",
+    "correct": "Justice",
+    "incorrect": [
+      "Confidentiality",
+      "Fidelity",
+      "Compassion"
+    ]
+  },
+  {
+    "id": 260,
+    "question": "260) A physician advertises guaranteed cure rates without scientific evidence. This is:",
+    "correct": "Professional misconduct",
+    "incorrect": [
+      "Ethical marketing",
+      "Evidence-based practice",
+      "Patient advocacy"
+    ]
+  },
+  {
+    "id": 261,
+    "question": "261) A physician is requested by a patient's employer to disclose the patient's diagnosis without permission. What is the most appropriate response?",
+    "correct": "Refuse unless patient consents or law requires",
+    "incorrect": [
+      "Disclose immediately",
+      "Tell coworkers",
+      "Provide verbal summary"
+    ]
+  },
+  {
+    "id": 262,
+    "question": "262) Which best demonstrates integrity in medical practice?",
+    "correct": "Providing truthful and accurate information",
+    "incorrect": [
+      "Hiding errors",
+      "Altering records",
+      "Accepting referral payments"
+    ]
+  },
+  {
+    "id": 263,
+    "question": "263) Refusing to treat because of religion violates:",
+    "correct": "Justice",
+    "incorrect": [
+      "Beneficence",
+      "Confidentiality",
+      "Accountability"
+    ]
+  },
+  {
+    "id": 264,
+    "question": "264) The main purpose of maintaining accurate medical records is to:",
+    "correct": "Support continuity of care and legal documentation",
+    "incorrect": [
+      "Increase revenue",
+      "Reduce workload",
+      "Advertise services"
+    ]
+  },
+  {
+    "id": 265,
+    "question": "265) A physician delegates a procedure to an unqualified assistant. Why is the physician responsible?",
+    "correct": "Physicians remain accountable for delegation",
+    "incorrect": [
+      "Delegation removes responsibility",
+      "Assistant solely responsible",
+      "Patient accepted risk"
+    ]
+  },
+  {
+    "id": 266,
+    "question": "266) Which is professional misconduct?",
+    "correct": "Practicing under the influence",
+    "incorrect": [
+      "Maintaining confidentiality",
+      "Continuing education",
+      "Consulting colleagues"
+    ]
+  },
+  {
+    "id": 267,
+    "question": "267) Receiving another patient's confidential report by mistake, the physician should:",
+    "correct": "Return/delete per policy",
+    "incorrect": [
+      "Read it",
+      "Share it",
+      "Post it"
+    ]
+  },
+  {
+    "id": 268,
+    "question": "268) Beneficence requires physicians to:",
+    "correct": "Act in patient's best interests",
+    "incorrect": [
+      "Follow family wishes",
+      "Maximize profits",
+      "Avoid difficult patients"
+    ]
+  },
+  {
+    "id": 269,
+    "question": "269) A competent patient refuses treatment. The physician should:",
+    "correct": "Respect the informed refusal",
+    "incorrect": [
+      "Force treatment",
+      "Call security",
+      "Ignore"
+    ]
+  },
+  {
+    "id": 270,
+    "question": "270) Public trust is promoted by:",
+    "correct": "Honest ethical competent practice",
+    "incorrect": [
+      "Guaranteed success ads",
+      "Financial incentives",
+      "Unnecessary investigations"
+    ]
+  },
+  {
+    "id": 271,
+    "question": "271) A colleague forged a license. You should:",
+    "correct": "Report appropriately",
+    "incorrect": [
+      "Ignore",
+      "Warn patients",
+      "Post online"
+    ]
+  },
+  {
+    "id": 272,
+    "question": "272) Conflict of interest example:",
+    "correct": "Financially motivated prescribing",
+    "incorrect": [
+      "Conference",
+      "Consultation",
+      "Ethics-approved research"
+    ]
+  },
+  {
+    "id": 273,
+    "question": "273) Professional licensing ensures physicians:",
+    "correct": "Are competent to practice safely",
+    "incorrect": [
+      "Earn equal salaries",
+      "Work privately",
+      "Receive funding"
+    ]
+  },
+  {
+    "id": 274,
+    "question": "274) Before publishing a patient photograph:",
+    "correct": "Written informed consent",
+    "incorrect": [
+      "Nurse permission",
+      "Security approval",
+      "Another physician approval"
+    ]
+  },
+  {
+    "id": 275,
+    "question": "275) Respect for colleagues is shown by:",
+    "correct": "Respectful collaboration",
+    "incorrect": [
+      "Humiliating juniors",
+      "Ignoring consults",
+      "Withholding information"
+    ]
+  },
+  {
+    "id": 276,
+    "question": "276) Knowingly issuing a false medical certificate is:",
+    "correct": "Professional misconduct",
+    "incorrect": [
+      "Acceptable",
+      "Advocacy",
+      "Flexible administration"
+    ]
+  },
+  {
+    "id": 277,
+    "question": "277) Responsibility for maintaining competence belongs to:",
+    "correct": "The physician",
+    "incorrect": [
+      "Family",
+      "Accountant",
+      "Insurer"
+    ]
+  },
+  {
+    "id": 278,
+    "question": "278) Patient privacy is best protected by:",
+    "correct": "Sharing only with authorized care team",
+    "incorrect": [
+      "Public discussions",
+      "Friends",
+      "Social media"
+    ]
+  },
+  {
+    "id": 279,
+    "question": "279) If beliefs conflict with lawful treatment:",
+    "correct": "Ensure continuity via appropriate referral",
+    "incorrect": [
+      "Abandon patient",
+      "Insult patient",
+      "Refuse future care"
+    ]
+  },
+  {
+    "id": 280,
+    "question": "280) The ultimate goal of medical professionalism is:",
+    "correct": "Protect patients with safe ethical care",
+    "incorrect": [
+      "Increase authority",
+      "Reduce oversight",
+      "Increase income"
+    ]
+  }
+
+  
+];
 const dataMET03 = [];
 const dataMET04 = [];
 
