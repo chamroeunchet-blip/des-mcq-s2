@@ -1567,18 +1567,28 @@ async function forceLocalLogout(reasonMsg) {
   }
 }
 
+
+
+
+
+        
 /* ចាប់យកទិន្នន័យពី questions.js គ្រប់ទម្រង់ (Array ត្រង់ ឬ Object តាមផ្នែក) */
+
+
+
 function resolveQuestionsSource() {
   if (window.allModulesData && typeof window.allModulesData === 'object') return window.allModulesData;
   if (typeof allModulesData !== 'undefined' && allModulesData && typeof allModulesData === 'object') return allModulesData;
   if (typeof questions !== 'undefined' && questions) return questions;
   if (window.questions) return window.questions;
+  if (typeof dataMET01 !== 'undefined' && dataMET01) return dataMET01;
   if (typeof quizData !== 'undefined' && quizData) return quizData;
   if (window.quizData) return window.quizData;
-  if (typeof rawQuestions !== 'undefined' && rawQuestions) return rawQuestions;
-  if (typeof allQuestions !== 'undefined' && allQuestions) return allQuestions;
   return null;
 }
+
+
+        
 
 function loadQuestionsFromJSAndInitQuiz() {
   if (isQuizScriptLoaded && resolveQuestionsSource()) {
